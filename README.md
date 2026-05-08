@@ -1,6 +1,8 @@
 # C* Compiler — Architecture & Technical Strategy
 
-<img width="618" height="708" alt="image" src="https://github.com/user-attachments/assets/450060ab-1e3d-4a5e-9f75-4b5a0eb974c0" />
+<img width="212" height="233" alt="Screenshot 2026-05-09 002134" src="https://github.com/user-attachments/assets/ddcd1aef-457f-4c26-beb6-a448e49cef14" />
+
+
 
 
 
